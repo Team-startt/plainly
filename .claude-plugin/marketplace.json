@@ -1,0 +1,20 @@
+{
+  "name": "plainly",
+  "owner": {
+    "name": "Dhirendra",
+    "email": "founder@startt.in"
+  },
+  "description": "plainly: a plain-English explainer for non-technical readers \u2014 an auto-triggering skill and an opt-in always-on Plainly output style.",
+  "plugins": [
+    {
+      "name": "plainly",
+      "source": "./",
+      "description": "Re-explains technical Claude Code answers in plain, jargon-free English for a non-technical reader.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dhirendra"
+      },
+      "category": "writing"
+    }
+  ]
+}

@@ -42,13 +42,13 @@ Every answer ends with the same offer: **"Want the deeper version?"** So you can
 plainly installs as a Claude Code plugin. The repo is its own marketplace, so two commands get you running:
 
 ```
-/plugin marketplace add startt/plainly
+/plugin marketplace add Team-startt/plainly
 /plugin install plainly@plainly
 ```
 
 The first command registers this repo as a plugin source. The second installs the `plainly` plugin (`plugin@marketplace`) from it. That's it.
 
-> `/plugin marketplace add startt/plainly` works once the repo is public on GitHub. Before then, test locally — see below.
+> `/plugin marketplace add Team-startt/plainly` works once the repo is public on GitHub. Before then, test locally — see below.
 
 ## Usage
 
@@ -141,7 +141,7 @@ Use `--strict` in CI to catch field typos and schema gaps. Contributions are ver
 
 ## Author
 
-Built by **Dhirendra** · [founder@startt.in](mailto:founder@startt.in) · [github.com/startt/plainly](https://github.com/startt/plainly)
+Built by **Dhirendra** · [founder@startt.in](mailto:founder@startt.in) · [github.com/Team-startt/plainly](https://github.com/Team-startt/plainly)
 
 Made for [Startt](https://startt.in), and for everyone who uses Claude Code without writing the code.
 
